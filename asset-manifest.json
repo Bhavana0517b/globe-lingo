@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/globe-lingo/static/css/main.116d1b84.css",
+    "main.js": "/globe-lingo/static/js/main.d311d621.js",
+    "index.html": "/globe-lingo/index.html",
+    "main.116d1b84.css.map": "/globe-lingo/static/css/main.116d1b84.css.map",
+    "main.d311d621.js.map": "/globe-lingo/static/js/main.d311d621.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.116d1b84.css",
+    "static/js/main.d311d621.js"
+  ]
+}
