@@ -1,0 +1,12 @@
+{
+  "en": { "name": "English" },
+  "hi": { "name": "Hindi" },
+  "te": { "name": "Telugu" },
+  "ta": { "name": "Tamil" },
+  "zh": { "name": "Chinese" },
+  "kn": { "name": "Kannada" },
+  "es": { "name": "Spanish" },
+  "de": { "name": "German" },
+  "ar": { "name": "Arabic" },
+  "fr": { "name": "French" }
+}

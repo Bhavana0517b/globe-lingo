@@ -1,0 +1,25 @@
+/* global styles */
+
+:root {
+  --card-bg: #ffffff;
+  --page-bg: #f4f7fb;
+  --accent: #6d9eed;
+  --muted: #6b7280;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(135deg, #eef6ff 0%, #f7fafc 100%);
+}
+
+/* center page */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
